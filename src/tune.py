@@ -55,7 +55,7 @@ def all_settings():
 
 # run everything and save
 def main():
-    queries = load_queries("query_estimates.csv")
+    queries = load_queries("data/query_estimates.csv")
     results = []
     for seed in SEEDS:
         jobs, runtimes = make_workload(queries, seed)
@@ -64,7 +64,7 @@ def main():
             results.append({"policy" : name, "aging": aging, "seed":seed, **metrics})
 
     df = pd.DataFrame(results)
-    df.to_csv("tuning_result.csv", index=False)
+    df.to_csv("results/tuning_result.csv", index=False)
     summary = df.groupby(["policy", "aging"], dropna=False)[
         ["mean_response", "makespan", "max_wait"]
     ].mean().round(3)
