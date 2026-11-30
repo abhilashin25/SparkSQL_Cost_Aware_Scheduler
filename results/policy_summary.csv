@@ -1,0 +1,12 @@
+policy,aging,mean_response,mean_makespan,mean_max_wait
+CostHeavyLimit,0.0,1.5099,9.6496,5.4798
+CostHeavyLimit,0.25,1.52,9.7161,5.5463
+CostHeavyLimit,0.5,1.5261,9.7029,5.5332
+CostHeavyLimit,1.0,1.5641,9.6868,5.517
+CostSJF,0.0,1.19,6.6116,2.6651
+CostSJF,0.25,1.2024,6.6094,2.6842
+CostSJF,0.5,1.2178,6.7047,2.5413
+CostSJF,1.0,1.289,6.6313,2.4616
+FIFO,,1.7839,6.2427,2.6115
+HRRN,,1.239,6.6514,2.4816
+HRRNHeavyLimit,,1.5359,9.6366,5.4668
