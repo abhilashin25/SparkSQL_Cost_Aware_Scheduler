@@ -1,6 +1,6 @@
-policy,makespan_mean,makespan_std,mean_response_mean,mean_response_std,p95_response_mean,p95_response_std,mean_wait_mean,mean_wait_std,p95_wait_mean,p95_wait_std,mean_slowdown_mean,mean_slowdown_std,heavy_mean_slowdown_mean,heavy_mean_slowdown_std,heavy_overlap_ratio_mean,heavy_overlap_ratio_std
-CostHeavyLimit,17.8721,0.6573,3.5689,1.3977,10.9083,4.6652,2.5661,1.4102,9.0953,4.5012,4.0546,1.7505,4.6985,1.9464,0.0,0.0
-CostSJF,17.386,0.9054,4.2787,1.2515,11.1292,4.1235,2.9558,1.2448,7.8901,3.468,7.0142,3.8048,3.0197,1.0788,0.7192,0.1202
-FIFO,18.3963,4.0924,6.3553,3.2541,12.3018,4.3463,4.9355,3.0062,9.2509,4.2685,12.6698,6.3301,2.9556,0.9387,0.6648,0.0568
-HRRN,17.2923,0.6542,4.8713,2.1129,10.9151,4.1917,3.577,2.0992,8.0085,3.5751,11.3104,5.8642,2.9886,1.0914,0.7007,0.0788
-HRRNHeavyLimit,17.4394,0.6507,3.713,1.7687,10.6931,4.578,2.7569,1.761,8.8187,4.2989,4.9753,2.7521,4.5663,1.9102,0.0,0.0
+policy,makespan_mean,makespan_std,mean_response_mean,mean_response_std,p95_response_mean,p95_response_std,mean_wait_mean,mean_wait_std,p95_wait_mean,p95_wait_std,mean_service_mean,mean_service_std,mean_slowdown_mean,mean_slowdown_std,heavy_mean_slowdown_mean,heavy_mean_slowdown_std,heavy_overlap_ratio_mean,heavy_overlap_ratio_std
+CostHeavyLimit,17.8721,0.6573,3.5689,1.3977,10.9083,4.6652,2.5661,1.4102,9.0953,4.5012,1.0029,0.0767,4.0546,1.7505,4.6985,1.9464,0.0,0.0
+CostSJF,17.386,0.9054,4.2787,1.2515,11.1292,4.1235,2.9558,1.2448,7.8901,3.468,1.3229,0.0876,7.0142,3.8048,3.0197,1.0788,0.7192,0.1202
+FIFO,18.3963,4.0924,6.3553,3.2541,12.3018,4.3463,4.9355,3.0062,9.2509,4.2685,1.4199,0.331,12.6698,6.3301,2.9556,0.9387,0.6648,0.0568
+HRRN,17.2923,0.6542,4.8713,2.1129,10.9151,4.1917,3.577,2.0992,8.0085,3.5751,1.2943,0.1079,11.3104,5.8642,2.9886,1.0914,0.7007,0.0788
+HRRNHeavyLimit,17.4394,0.6507,3.713,1.7687,10.6931,4.578,2.7569,1.761,8.8187,4.2989,0.9561,0.071,4.9753,2.7521,4.5663,1.9102,0.0,0.0
