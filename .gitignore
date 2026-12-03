@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Spark SQL generated files
+/data/generated/
+metastore_db/
+spark-warehouse/
+spark-warehouse-*/
+derby.log
+
+# macOS files
+.DS_Store
